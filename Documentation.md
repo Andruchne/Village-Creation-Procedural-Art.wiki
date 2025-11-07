@@ -13,7 +13,8 @@ All these steps have been undergone in this project, and are subject to be cover
 # Research
 ## Architectural Elemements
 First, the aimed for architecture needed to be analysed.<br>
-For this purpose, reference pictures from the original game were collected and summarised in their details, creating a list of requirements out of them.
+For this purpose, reference pictures from the original game were collected and summarised in their details,<br>
+creating a list of requirements out of them.
 
 <img width="700" height="500" alt="Structures" src="https://github.com/user-attachments/assets/28d1726a-a985-444c-9638-9d4ed7f496a9" />
 
@@ -25,7 +26,8 @@ These would then be a guideline for what kinds of texture variation will be need
 
 ## Village Structure
 Additionally, the road and structure placement needed to be taken into consideration.<br>
-This would give insight into how many different types of building should be included in one village, as well as the shape of the road.
+This would give insight into how many different types of building should be included in one village,<br>
+as well as the shape of the road.
 
 <img width="346" height="346" alt="image24" src="https://github.com/user-attachments/assets/d0954de9-6675-430a-81d5-c12ebb67a0b9" />
 <img width="615" height="346" alt="image23" src="https://github.com/user-attachments/assets/997b3399-3bb6-4144-9b63-0c9681367ee6" />
